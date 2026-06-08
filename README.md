@@ -55,6 +55,6 @@ Criando um visual moderno e dinâmico inspirado em interfaces profissionais.
 
 ## 🖇️ Links 
 
-Repositório: 
+Repositório: https://github.com/luancarlos13/Slider-Refrigerante
 
-Deploy do Projeto:
+Deploy do Projeto: https://luancarlos13.github.io/Slider-Refrigerante/
